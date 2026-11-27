@@ -1,0 +1,37 @@
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        // create the scanner for user input.
+        Scanner scanner = new Scanner(System.in);
+        boolean run = true;
+
+        // use while loop to keep generating menu until user exits.
+        while (run) {
+            System.out.println("\n" + "Welcome to MyRef");
+            System.out.println("1: Rules Guide");
+            System.out.println("2: Practice");
+            System.out.println("3: Quiz");
+            System.out.println("4: Progress");
+            System.out.println("5: Exit");
+
+            // use string input to avoid problems.
+            String choice = scanner.nextLine();
+            if (choice.equals("1")) {
+                System.out.println("Rules Guide");
+            } else if (choice.equals("2")) {
+                System.out.println("Practice");
+            } else if (choice.equals("3")) {
+                System.out.println("Quiz");
+            } else if (choice.equals("4")) {
+                System.out.println("Progress");
+            } else if (choice.equals("5")) {
+                run = false;
+                System.out.println("Thank you for using MyRef!");
+            } else {
+                System.out.println("Invalid! Try again.");
+            }
+        }
+
+        scanner.close();
+    }
+}
