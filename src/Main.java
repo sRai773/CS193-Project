@@ -17,7 +17,8 @@ public class Main {
             // use string input to avoid problems.
             String choice = scanner.nextLine();
             if (choice.equals("1")) {
-                System.out.println("Rules Guide");
+                // direct the user to the Rules class when clicked 1.
+                Rules.showRules(scanner);
             } else if (choice.equals("2")) {
                 System.out.println("Practice");
             } else if (choice.equals("3")) {
