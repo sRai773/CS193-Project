@@ -20,7 +20,8 @@ public class Main {
                 // direct the user to the Rules class when clicked 1.
                 Rules.showRules(scanner);
             } else if (choice.equals("2")) {
-                System.out.println("Practice");
+                // direct the user to the Practice class when clicked 2.
+                Practice.practiceQuestions(scanner);
             } else if (choice.equals("3")) {
                 System.out.println("Quiz");
             } else if (choice.equals("4")) {
