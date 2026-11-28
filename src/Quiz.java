@@ -75,6 +75,8 @@ public class Quiz {
         // display the scores so it's easier to display in the progress screen
         System.out.println("\n" + "Quiz results");
         System.out.println("Score" + score + "/5 - Percent: " + (score*100)/5 + "%");
+        // add this line to deliver all the scores from the quiz section to the progress screen.
+        Progress.addScore(score);
     }
 
     // function returns a boolean rather than void so I can use it to call questions in my checkQuiz method.

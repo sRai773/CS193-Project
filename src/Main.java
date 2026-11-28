@@ -26,7 +26,8 @@ public class Main {
                 // direct the user to the Quiz class when clicked 3.
                 Quiz.showQuiz(scanner);
             } else if (choice.equals("4")) {
-                System.out.println("Progress");
+                // direct the user to the Progress class when clicked 4.
+                Progress.showProgress();
             } else if (choice.equals("5")) {
                 run = false;
                 System.out.println("Thank you for using MyRef!");
