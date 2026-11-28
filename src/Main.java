@@ -23,7 +23,8 @@ public class Main {
                 // direct the user to the Practice class when clicked 2.
                 Practice.practiceQuestions(scanner);
             } else if (choice.equals("3")) {
-                System.out.println("Quiz");
+                // direct the user to the Quiz class when clicked 3.
+                Quiz.showQuiz(scanner);
             } else if (choice.equals("4")) {
                 System.out.println("Progress");
             } else if (choice.equals("5")) {
