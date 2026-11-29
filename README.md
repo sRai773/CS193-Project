@@ -11,7 +11,11 @@ Whenever I observe amateur soccer referees they don't always know what they're d
 A program that has a menu which leads to all the different screens needed. For instance, Rules screen which has all the guides and rules for the user to read and memorize. Next, the Practice Screen that gives user Scenarios and lets them practice their skills. Next, Quiz screen which lets the user test their knowledge. Lastly, the progress screen that lets the user see their progress through the quiz scores.
 
 ## Diagrams
-(Flowchart) (CS193 MVP matrix.pdf)
+(Screenshot 2026-11-01 175256) (file:///C:/Users/shaur/Downloads/CS193%20MVP%20matrix.pdf)
+
+## Video Demo
+
+
 
 ## Project Goal
 
@@ -54,11 +58,12 @@ Choose Practice to view referee scenarios.
 Choose Quiz to answer mc questions.
 Choose Progress to view your quiz scores.
 
-## Schedule features
+## Schedule features, Roadmap
 
 - [ ] Add more advanced ref scenarios.
 - [X] Show improvement over time in a graphic.
 - [X] Have multiple difficulty levels.
+- [ ] Permanently save quiz scores.
 
 ## Author
 
