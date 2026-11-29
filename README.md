@@ -10,11 +10,29 @@ Whenever I observe amateur soccer referees they don't always know what they're d
 
 A program that has a menu which leads to all the different screens needed. For instance, Rules screen which has all the guides and rules for the user to read and memorize. Next, the Practice Screen that gives user Scenarios and lets them practice their skills. Next, Quiz screen which lets the user test their knowledge. Lastly, the progress screen that lets the user see their progress through the quiz scores.
 
+## Diagrams
+(Flowchart) (CS193 MVP matrix.pdf)
+
+## Project Goal
+
+The goal of MyRef is to help new soccer referees improve their knowledge of soccer rules, practice making correct decisions, and make sure their officiating is as accurate as possible.
+
 ## Tech Stack
 
 - **Language:** Java.
 - **Libraries:** Java libraries like Scanner and ArrayList.
+- **Development tools:** Used IntelliJ.
+- **Visual Graph:** Used Java Swing and GUI.
 - **External tools:** No API's but store data in txt files.
+
+## MVP Features
+
+- [x] Create a main menu.
+- [x] Create a soccer rules guide.
+- [x] Add practice scenarios.
+- [x] Create randomized quizzes without repeated questions.
+- [x] Display quiz scores and progress.
+- [X] Display saved quiz scores in the progress screen.
 
 ## Setup
 
@@ -36,16 +54,12 @@ Choose Practice to view referee scenarios.
 Choose Quiz to answer mc questions.
 Choose Progress to view your quiz scores.
 
-```bash
-./backup.sh ~/Documents
-```
-
-## Roadmap
+## Schedule features
 
 - [ ] Add more advanced ref scenarios.
-- [ ] Show improvement over time in a graphic.
-- [ ] Have multiple difficulty levels.
+- [X] Show improvement over time in a graphic.
+- [X] Have multiple difficulty levels.
 
 ## Author
 
-Shaurya Rai, 
+Shaurya Rai, CS193
