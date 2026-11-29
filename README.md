@@ -1,4 +1,4 @@
-# CS193 Soccer Referee Assistant
+# CS193 Soccer Referee Assistant - MyRef
 
 A Java Program that helps Soccer Referees practice basic fundamental skills to be better.
 
@@ -11,11 +11,11 @@ Whenever I observe amateur soccer referees they don't always know what they're d
 A program that has a menu which leads to all the different screens needed. For instance, Rules screen which has all the guides and rules for the user to read and memorize. Next, the Practice Screen that gives user Scenarios and lets them practice their skills. Next, Quiz screen which lets the user test their knowledge. Lastly, the progress screen that lets the user see their progress through the quiz scores.
 
 ## Diagrams
-(Screenshot 2026-11-01 175256) (file:///C:/Users/shaur/Downloads/CS193%20MVP%20matrix.pdf)
+(Screenshot 2026-11-01 175256) (CS193 MVP matrix.pdf)
 
 ## Video Demo
 
-
+https://www.youtube.com/watch?v=4dsCxqbt5rU
 
 ## Project Goal
 
