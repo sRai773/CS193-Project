@@ -40,15 +40,66 @@ The goal of MyRef is to help new soccer referees improve their knowledge of socc
 
 ## Setup
 
-Clone the repo.
-cd into the project.
-Run the program.
+## Step 1: Clone the repository
 
 ```bash
-git clone https://github.com/you/your-project
-cd your-project
-./install.sh   # or whatever
+git clone https://github.com/sRai773/CS193-Project.git
 ```
+
+## Step 2: Enter the project directory
+
+```bash
+cd CS193-Project
+```
+
+## Step 3: Compile the Java files
+
+```bash
+javac -d out src/*.java
+```
+
+## Step 4: Run the program
+
+```bash
+java -cp out Main
+```
+```
+
+OR the user can open the project in IntelliJ and run the file Main.java in there.
+
+
+## Sample input
+
+Welcome to MyRef
+1: Rules Guide
+2: Practice
+3: Quiz
+4: Progress
+5: Exit
+
+Soccer Rules
+1: Offside
+2: Handball
+3: Yellow Card
+4: Red Card
+5: Penalty
+6: Throw in
+7: Back to Main Menu
+
+Practice Questions
+1: Offside questions
+2: Handball questions
+3: Yellow Card questions
+4: Penalty questions
+5: Back to Main Menu
+
+
+## Sample output
+
+-- output from the quiz section:
+Quiz results
+Score 2/5 - Percent: 40%
+
 
 ## Usage
 
